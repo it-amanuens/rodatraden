@@ -4,7 +4,7 @@ django-crispy-forms==2.7  # Nice looking forms
 django-tables2==3.0.1  # Tables for lists
 django-filter==26.1  # Filtering the lists
 django-bootstrap-modal-forms==3.0.5  # Nice modals for forms
-django-widget-tweaks==1.5.1  # Flexible form widgets
+django-widget-tweaks==1.6.0  # Flexible form widgets
 django-registration==5.2.1  # User registration manager
 django-simple-captcha==0.7.0  # Recaptcha for user creation
 openpyxl==3.1.5  # Managing excel files
