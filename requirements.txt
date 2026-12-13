@@ -1,4 +1,4 @@
-Django==6.1.1  # Base django module
+Django==6.1.4  # Base django module
 django-bootstrap4==26.2  # CSS base
 django-crispy-forms==2.7  # Nice looking forms
 django-tables2==3.0.1  # Tables for lists
@@ -8,7 +8,7 @@ django-widget-tweaks==1.5.1  # Flexible form widgets
 django-registration==5.2.1  # User registration manager
 django-simple-captcha==0.7.0  # Recaptcha for user creation
 openpyxl==3.1.5  # Managing excel files
-Pillow==12.3.0  # Image processing
+Pillow==13.0.0  # Image processing
 psycopg2-binary==2.9.13  # Postgresql
 crispy-bootstrap5==2026.9  # Required for new django version
 whitenoise  # Serve static files in production (pin version after confirming with pip freeze)
